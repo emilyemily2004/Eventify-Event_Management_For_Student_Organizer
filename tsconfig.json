@@ -16,5 +16,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "src/components/organizer/Dashboard.jsx", "src/components/student/EventCard.jsx"  ]
 }

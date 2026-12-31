@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Eventify",
-    "slug": "Eventify",
+    "slug": "eventify",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "eventify.emily_2004"
     },
     "web": {
       "output": "static",
@@ -34,11 +35,28 @@
             "imageWidth": 76
           }
         }
-      ]
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/eventify_logo.png",
+          "color": "#58A5F6"
+        }
+      ],
+      "expo-font",
+      "expo-sqlite",
+      "@react-native-community/datetimepicker"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c1f7c654-3f7a-428d-9d3b-22f14ecce604"
+      }
+    },
+    "owner": "emily2004s-team"
   }
 }
